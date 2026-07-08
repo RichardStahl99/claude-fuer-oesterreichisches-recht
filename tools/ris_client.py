@@ -64,6 +64,8 @@ GESETZESNUMMER = {
     "DHG": "10008209",    # Dienstnehmerhaftpflichtgesetz (BGBl 80/1965) — verifiziert (§2 HTTP 200, Artikel=1)
     "PATG": "10002181",   # Patentgesetz 1970 (BGBl 259/1970) — verifiziert (§6 HTTP 200)
     "EFZG": "10008308",   # Entgeltfortzahlungsgesetz (BGBl 399/1974) — verifiziert (§1 HTTP 200, Artikel=1); gilt für Arbeiter, § 1 Abs 2 nimmt Angestellte (AngG) aus
+    "ESTG": "10004570",   # Einkommensteuergesetz 1988 (BGBl 400/1988) — verifiziert (§16/§25/§67/§77 HTTP 200)
+    "ASVG": "10008147",   # Allgemeines Sozialversicherungsgesetz (BGBl 189/1955) — verifiziert (§44/§45/§69 HTTP 200)
 }
 
 # Gesetze, deren Paragrafen in RIS unter einem Artikel adressiert werden (sonst 404).
