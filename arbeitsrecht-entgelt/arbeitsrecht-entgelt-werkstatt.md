@@ -56,7 +56,7 @@ Erkennbarkeits-Prüftabelle, getrennt nach Position:
 
 | Kriterium | Nachzahlungszeile (3 × 850 € April–Juni, in Juli-Abrechnung, fiktiv) | Laufende Erhöhung (monatlich 850 € ab Juli, fiktiv) |
 |---|---|---|
-| Sprunghöhe | punktuell, mehrere Monate rückwirkend in einer Zeile | ca. +16 % gegenüber dem bisherigen Fixum — spürbar, aber ins laufende Fixum eingearbeitet |
+| Sprunghöhe | punktuell, mehrere Monate rückwirkend in einer Zeile | ca. +16,7 % gegenüber dem bisherigen Fixum — spürbar, aber ins laufende Fixum eingearbeitet |
 | Abrechnungsbild | **gesondert ausgewiesene Nachzahlungszeile** → auffällig | **unauffällig** in den laufenden Fixum-Betrag eingearbeitet, keine Kennzeichnung |
 | Plausibler Anlass | kein erkennbarer Anlass (keine Beförderung, keine KV-Erhöhung dieser Größenordnung) | ebenso kein erkennbarer Anlass |
 | Position/Einblick | keine Lohnverrechnungs-/Personalfunktion des Dienstnehmers (fiktiv) | dito |
@@ -95,7 +95,7 @@ Für den Teil, der im Gate zu Ausgang A tendiert (laufende Erhöhung), ist zusä
 | **Verbleibende Forderung (nur Nachzahlungszeile, Ausgang B)** | € (fiktiv) | § 16 Abs 2 Satz 2 EStG — gesetzliche DG-Pflicht zur Berücksichtigung beim laufenden Arbeitslohn im aufrechten DV | s. o. | € _____ |
 
 - **Brutto oder netto?** Das Angebot (2/3 Erlass : 1/3 Rückzahlung) bezieht sich nach Aktenlage auf eine vom Dienstgeber genannte Brutto-Summe — **Prüfpunkt, keine gesicherte Rechtslage** (keine OGH-Linie, nur WKO als externe Autorität). Die Brutto-Zahl des Dienstgebers ist **nicht unwidersprochen** zu akzeptieren, insbesondere solange der Höchstbeitragsgrundlagen-Effekt nicht geprüft ist.
-- **HBGl-Prüfpunkt:** Ob der Anteil oberhalb der monatlichen Höchstbeitragsgrundlage liegt (dann kein SV-Effekt auf diesen Teil) oder darunter (dann § 69 Abs 1 ASVG-Weg), ist **live** zu klären — diese Frage bleibt in diesem Musterdurchlauf bewusst als Variable offen und wird die künftige Test-Akte anhand konkreter Zahlen für beide Konstellationen zeigen.
+- **HBGl-Prüfpunkt:** Ob der Anteil oberhalb der monatlichen Höchstbeitragsgrundlage liegt (dann kein SV-Effekt auf diesen Teil) oder darunter (dann § 69 Abs 1 ASVG-Weg), ist **live** zu klären — diese Frage zeigt die Test-Akte `testakten/entgelt-ueberzahlung/` (loesung.md) anhand konkreter Zahlen für beide Konstellationen.
 - **Erlass-Falle (§ 25 EStG) — vollständig offen:** Das 2/3-Erlass-Angebot (fiktiv) ist **vor** jeder Unterschrift mit dem Steuerberater zu klären. Keine österreichische Quelle beantwortet, ob der erlassene Teil als Vorteil aus dem Dienstverhältnis nachzuversteuern ist.
 
 ---
@@ -134,7 +134,7 @@ Für den Teil, der im Gate zu Ausgang A tendiert (laufende Erhöhung), ist zusä
 
 - Normen über RIS-Permalink: `python3 tools/ris_client.py norm ABGB 1431` (condictio indebiti), `norm ABGB 1437` (Redlichkeit), `norm ABGB 1486` (Verjährung), `norm ABGB 863` (konkludenter Konsens), `norm EO 293` (Aufrechnung/Existenzminimum), `norm ESTG 16` / `25` / `67` / `77` (Lohnsteuer-Rückabwicklung), `norm ASVG 44` / `45` / `69` (Beitragsgrundlage/HBGl).
 - Judikatur live: `python3 tools/ris_client.py judikatur "gutgläubiger Verbrauch Übergenuss" --gericht OGH` (Arbeitsrecht = **ObA-Senat, 8./9. Senat**).
-- **Brutto/Netto-Bemessung, HBGl-Meldemechanik, Aufrollungsfristen (WKO/ÖGK/BMF)** stets live beziehen — nie aus Modellwissen. Das sind externe Autoritäten, keine RIS-permalink-fähigen Bundesgesetze (→ Grounding-Abschnitt, README).
+- **Brutto/Netto-Bemessung, HBGl-Meldemechanik, Aufrollungs-Detailfristen (WKO/ÖGK/BMF)** stets live beziehen — nie aus Modellwissen; das sind externe Autoritäten (Ausnahme: die 15.-Februar-Frist für Vorjahresbezüge ist in § 77 Abs 5 EStG kodifiziert — Nachbar-Tatbestand, → Grounding-Abschnitt, README).
 - Keine GZ/RS-Nummer aus Modellwissen (`references/quellenhygiene.md`).
 
 ## Architektur (Phase-3-Muster)

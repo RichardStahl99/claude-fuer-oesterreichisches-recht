@@ -41,7 +41,7 @@ Mehrere zentrale Fragen dieser Vertikale sind **nicht** durch Bundesgesetz oder 
 
 - **Brutto- oder Netto-Bemessung** der Rückforderung: keine OGH-Linie auffindbar (12 dokumentierte Suchvarianten, 0 Treffer) — einzige Quelle WKO.
 - **Erlass-Falle (§ 25 EStG):** ob ein (Teil-)Erlass als Vorteil aus dem Dienstverhältnis nachversteuert wird, ist **vollständig offen** — weder BMF/LStR noch WKO/AK beantworten dies; reiner Prüfpunkt für den Steuerberater.
-- **Aufrollungsfristen** (15. Februar/31. Mai des Folgejahres) und die **Höchstbeitragsgrundlagen-Meldemechanik** bei der ÖGK: nur über WKO- bzw. ÖGK-Sekundärquellen belegt, nicht über einen RIS-Permalink.
+- **Aufrollungsfristen:** die 15.-Februar-Frist hat für Vorjahresbezüge einen Primärrechts-Anker in § 77 Abs 5 EStG (Nachbar-Tatbestand); die 31.-Mai-Frist und die **Höchstbeitragsgrundlagen-Meldemechanik** bei der ÖGK sind nur über WKO- bzw. ÖGK-Sekundärquellen belegt.
 
 Diese Einschränkung gilt für alle Vertikalen, die eine Verwaltungspraxis oder einen Kollektivvertrag als Rechtsgrundlage heranziehen — nicht nur für `arbeitsrecht-entgelt`.
 
