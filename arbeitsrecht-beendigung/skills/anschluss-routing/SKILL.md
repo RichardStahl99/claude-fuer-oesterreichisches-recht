@@ -27,6 +27,7 @@ Wählt nach dem ersten Ergebnis die passende Vertiefung, Fristensicherung oder A
   - Kündigung anfechten → `kuendigungsschutz-anfechtung`.
   - Geld am Ende → `beendigungsansprueche`.
   - Verhältnis läuft weiter, Bedingungen ändern sich (Nachtrag/Änderungsangebot) → Skill `einstieg-vertragsaenderung` im Plugin `arbeitsrecht-vertragsaenderung`.
+  - Entgelt wurde irrtümlich über-/nachgezahlt, Dienstgeber fordert zurück → Plugin `arbeitsrecht-entgelt` (`einstieg-entgelt`).
   - Außerhalb des Plugins (laufendes AV, Entgelt/Arbeitszeit, GlBG-Diskriminierung, Betriebsübergang AVRAG, Sozialversicherung, besonderer Kündigungsschutz im Detail) → ausdrücklich verweisen.
 - **Konkreten Folge-Skill mit Slug benennen** — nicht generisch „weitermachen".
 - **Fristen vorab markieren** (`[Frist prüfen: § 105 Abs 4 ArbVG — 2 Wochen]`), nie aus Modellwissen finalisieren.
