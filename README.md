@@ -33,6 +33,8 @@ gewaehrleistung-konsumentenschutz/   Plugin: Gewährleistung (VGG vs §§ 922 ff
 mietzins-mrg/                        Plugin: Mietzinsrecht (MRG, Richtwert, § 16 Abs 8)
 zivilprozess-exekution/              Plugin: Forderungsdurchsetzung (JN/ZPO/EO)
 arbeitsrecht-beendigung/             Plugin: Beendigung Arbeitsverhältnis (AngG/ArbVG/ASGG)
+arbeitsrecht-vertragsaenderung/      Plugin: Vertragsänderung im aufrechten Dienstverhältnis (§ 863/§ 879 Abs 3 ABGB)
+arbeitsrecht-entgelt/                Plugin: Entgelt-Überzahlung & Rückabwicklung (§ 1431 ABGB, EStG/ASVG)
 ```
 
 Wer ein Rechtsgebiet ergänzen will: siehe **`AGENTS.md`** (Architektur-Regeln, Muster, Pflichtprüfungen).
@@ -61,6 +63,8 @@ Jede Vertikale folgt demselben Muster: eine Einstiegs-Triage, ein **Headline-Gat
 | `mietzins-mrg` | Mietzinsrecht (MRG) | Anwendungsbereich **Voll-/Teil-/Vollausnahme** (§ 1 MRG) |
 | `zivilprozess-exekution` | Forderungsdurchsetzung | **Zuständigkeit (JN)** + Anwaltspflicht (§ 27 ZPO) |
 | `arbeitsrecht-beendigung` | Beendigung Arbeitsverhältnis | **Beendigungsart** (Kündigung/Entlassung/…) |
+| `arbeitsrecht-vertragsaenderung` | Vertragsänderung im aufrechten Dienstverhältnis | **Änderungsregime** (einvernehmlich/Änderungskündigung/konkludent) |
+| `arbeitsrecht-entgelt` | Entgelt-Überzahlung & Rückabwicklung | **Rückforderbarkeit** — gutgläubiger Verbrauch, § 1431 ABGB |
 
 ## Status / Roadmap
 
@@ -69,9 +73,11 @@ Jede Vertikale folgt demselben Muster: eine Einstiegs-Triage, ein **Headline-Gat
 - [x] **Phase 3 — `mietzins-mrg`** (MRG/Richtwert) + Test-Akte. Beweis: Grundlagen blieben **unverändert** (`git diff`).
 - [x] **Phase 4 — `zivilprozess-exekution`** (JN/ZPO/EO) + Test-Akte.
 - [x] **Phase 5 — `arbeitsrecht-beendigung`** (AngG/ArbVG/ASGG) + Test-Akte.
+- [x] **Phase 6 — `arbeitsrecht-vertragsaenderung`** (Änderungsregime § 863 ABGB, Klausel-Inhaltskontrolle § 879 Abs 3 ABGB, DE→AT-Audit) + Test-Akte.
+- [x] **Phase 7 — `arbeitsrecht-entgelt`** (§ 1431 ABGB, gutgläubiger Verbrauch, EStG/ASVG) + Test-Akte.
 - [ ] **Geplant:** Gesellschaftsrecht (UGB/GmbHG + Notariatsakt), Berufsrecht (RAO), Familienrecht/Außerstreit (AußStrG), Insolvenz (IO).
 
-Stand: 4 Plugins, 24 Skills, 4 Test-Akten, 13 verifizierte Gesetzesnummern. Die geteilten Grundlagen wurden über alle Gebiete hinweg **nicht** verändert — der Schnitt Motor/Rechtsschicht trägt.
+Stand: 6 Plugins, 36 Skills, 6 Test-Akten, 19 verifizierte Gesetzesnummern. Die geteilten Grundlagen wurden über alle Gebiete hinweg **nicht** verändert — der Schnitt Motor/Rechtsschicht trägt.
 
 ## Wichtige Vorbehalte
 

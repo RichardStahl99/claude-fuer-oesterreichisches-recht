@@ -25,7 +25,7 @@ anschluss-routing                   (Router: Vertragsänderung / Beendigung / Zi
 
 ## Musterdurchlauf: Fixum-Überzahlung mit Erlass-Angebot
 
-**Hinweis zur Test-Akte:** Der vollständige Regressionsfall — `sachverhalt.md` + `loesung.md` unter `testakten/entgelt-ueberzahlung/` — entsteht erst in einer Folge-Aufgabe (Anonymisierte Test-Akte) und existiert zum Zeitpunkt dieses Dokuments **noch nicht**. Dieser Musterdurchlauf verwendet bereits die dafür vorgesehenen fiktiven Eckdaten aus der Design-Spec (`docs/superpowers/specs/2026-07-08-arbeitsrecht-entgelt-design.md` § 4), damit die Skill-Kette an einem konkreten Beispiel gezeigt werden kann. Sobald `testakten/entgelt-ueberzahlung/` angelegt ist, wird dieser Abschnitt auf den dortigen Pfad verweisen. **Alle Zahlen fiktiv/illustrativ.** Keine Rechtsberatung.
+**Hinweis zur Test-Akte:** Der vollständige Regressionsfall — `sachverhalt.md` + `loesung.md` unter `testakten/entgelt-ueberzahlung/` — liegt inzwischen vor. Dieser Musterdurchlauf verwendet dieselben fiktiven Eckdaten wie die Design-Spec (`docs/superpowers/specs/2026-07-08-arbeitsrecht-entgelt-design.md` § 4), damit die Skill-Kette an einem konkreten Beispiel gezeigt werden kann. **Alle Zahlen fiktiv/illustrativ.** Keine Rechtsberatung.
 
 **Ausgangslage (fiktiv):** Angestellte:r bei der **MUSTER IT Consulting AG** (fiktiv); aufrechtes Dienstverhältnis. Fixum laut Dienstvertrag **14 × 5.100 €** (Jahreszielgehalt 96.400 €, davon variabler Anteil 25.000 €). Ab der **Juli-Abrechnung** zahlt der Dienstgeber **kommentarlos 14 × 5.950 €** — inklusive einer **Nachzahlungszeile rückwirkend per April** (3 × 850 € für April bis Juni). Der Dienstgeber entdeckt die Überzahlung erst nach **rund 15 Monaten** und bietet an: **2/3 der Überzahlung werden erlassen, 1/3 zahlt der Dienstnehmer zurück.** Die Aufstellungen von Dienstgeber und Dienstnehmer über Zeitraum und Gesamthöhe **weichen voneinander ab**. Ein schriftliches Angebot liegt (Stand dieses Musterdurchlaufs) noch nicht vor.
 
@@ -143,7 +143,7 @@ Nutzt `references/zitierweise.md` und `references/methodik-buergerliches-recht.m
 
 ## Verifikation
 
-Regressionsfall `testakten/entgelt-ueberzahlung/` (sachverhalt.md + loesung.md) — **wird in einer Folge-Aufgabe angelegt**, noch nicht Teil dieses Commits. Definition of Done, sobald erstellt: muss die Gate-Teilbarkeit (Nachzahlungszeile vs. laufende Erhöhung) korrekt treffen, keine deutschen Kontrastbegriffe („Entreicherung", „betriebliche Übung") verwenden und ausschließlich RIS-auflösbare Fundstellen liefern — mit Ausnahme der externen Autoritäten (WKO/ÖGK/BMF; kein RIS-Permalink; aus `verify.py`-Check ausgenommen).
+Regressionsfall `testakten/entgelt-ueberzahlung/` (sachverhalt.md + loesung.md) liegt vor. Definition of Done: trifft die Gate-Teilbarkeit (Nachzahlungszeile vs. laufende Erhöhung) korrekt, verwendet keine deutschen Kontrastbegriffe („Entreicherung", „betriebliche Übung") und liefert ausschließlich RIS-auflösbare Fundstellen — mit Ausnahme der externen Autoritäten (WKO/ÖGK/BMF; kein RIS-Permalink; aus `verify.py`-Check ausgenommen).
 
 ## Berufsrechtlicher Rahmen
 
