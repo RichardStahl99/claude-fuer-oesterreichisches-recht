@@ -7,7 +7,7 @@ description: "Einstiegs-Triage bei Entgelt-Überzahlung/Rückforderung (Anwalts-
 
 ## Fachlicher Anker
 
-- **Normen (über RIS auflösen, `tools/ris_client.py`):** § 1431 ABGB (condictio indebiti — Rückforderung der irrtümlichen Zahlung) — GNR 10001622; § 1437 ABGB (Redlichkeit des Empfängers) — GNR 10001622; § 1479 ABGB (Verjährungsfristen) — GNR 10001622; § 1486 Z 5 ABGB (3-Jahres-Verjährung; Übergenuss-Rückforderung analog) — GNR 10001622; § 863 ABGB (konkludenter Konsens; Abgrenzung zur gewollten Erhöhung) — GNR 10001622; § 293 EO (Aufrechnung gegen laufendes Entgelt/Existenzminimum) — GNR 10001700; § 16 Abs 2, § 25 EStG 1988 (Rückzahlung als Werbungskosten (Permalink RIS-verifiziert HTTP 200; Werbungskosten-Praxis lt. LStR: externe Autorität, nicht wortverifiziert); Vorteil aus dem Dienstverhältnis) — GNR 10004570; § 45 ASVG (Beitragsgrundlage/Höchstbeitragsgrundlage) — GNR 10008147; ASGG (Verfahren vor dem Arbeits- und Sozialgericht) — GNR 10000813.
+- **Normen (über RIS auflösen, `tools/ris_client.py`):** § 1431 ABGB (condictio indebiti — Rückforderung der irrtümlichen Zahlung) — GNR 10001622; § 1437 ABGB (Redlichkeit des Empfängers) — GNR 10001622; § 1479 ABGB (Verjährungsfristen) — GNR 10001622; § 1486 Z 5 ABGB (3-Jahres-Verjährung; Übergenuss-Rückforderung analog) — GNR 10001622; § 863 ABGB (konkludenter Konsens; Abgrenzung zur gewollten Erhöhung) — GNR 10001622; § 293 EO (Aufrechnung gegen laufendes Entgelt/Existenzminimum) — GNR 10001700; § 16 Abs 2, § 25 EStG 1988 (Rückzahlung als Werbungskosten (Gesetzes-Wortlaut live gelesen 2026-07-08: „Erstattung (Rückzahlung) von Einnahmen“; Abs 2 Satz 2 = Pflicht des DG zur Berücksichtigung beim laufenden Arbeitslohn im aufrechten DV; LStR-Detailpraxis: externe Autorität); Vorteil aus dem Dienstverhältnis) — GNR 10004570; § 45 ASVG (Beitragsgrundlage/Höchstbeitragsgrundlage) — GNR 10008147; ASGG (Verfahren vor dem Arbeits- und Sozialgericht) — GNR 10000813.
 - **Quellenhygiene:** `references/quellenhygiene.md`, `references/zitierweise.md`, `references/ris-quellen.md`. Keine Geschäftszahl aus Modellwissen.
 - **Konvention:** Aufbau nach `references/anwalts-dashboard-konvention.md`.
 
@@ -60,7 +60,7 @@ Vorrangig **`rueckforderung-gate`** — die Rückforderbarkeit ist die Weiche; o
 - `§ 1437 iVm § 1486 Z 5 ABGB` — Redlichkeit des Empfängers; 3-Jahres-Verjährung der Übergenuss-Rückforderung (analog)
 - `§ 863 ABGB` — konkludenter Konsens: Abgrenzung zur gewollten (schlüssigen) Gehaltserhöhung
 - `§ 293 EO` — Aufrechnung gegen laufendes Entgelt nur bis zum Existenzminimum
-- `§ 16 Abs 2 / § 25 EStG 1988` — Rückzahlung als Werbungskosten (Permalink RIS-verifiziert HTTP 200; Werbungskosten-Praxis lt. LStR: externe Autorität, nicht wortverifiziert) bzw. Vorteil aus dem Dienstverhältnis (Erlass-Falle — § 25-Anwendung bislang nicht durch belastbare AT-Quelle belegt, Prüfpunkt)
+- `§ 16 Abs 2 / § 25 EStG 1988` — Rückzahlung als Werbungskosten (Gesetzes-Wortlaut live gelesen 2026-07-08: „Erstattung (Rückzahlung) von Einnahmen“; Abs 2 Satz 2 = Pflicht des DG zur Berücksichtigung beim laufenden Arbeitslohn im aufrechten DV; LStR-Detailpraxis: externe Autorität) bzw. Vorteil aus dem Dienstverhältnis (Erlass-Falle — § 25-Anwendung bislang nicht durch belastbare AT-Quelle belegt, Prüfpunkt)
 - `§ 45 ASVG` — Beitragsgrundlage/Höchstbeitragsgrundlage (SV-Korrektur bei Rückabwicklung)
 - `ASGG` — Verfahren vor dem Arbeits- und Sozialgericht (Zuständigkeit)
 
