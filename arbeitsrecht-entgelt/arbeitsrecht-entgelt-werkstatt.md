@@ -90,7 +90,7 @@ Für den Teil, der im Gate zu Ausgang A tendiert (laufende Erhöhung), ist zusä
 
 | Position (Zeitraum/Art, fiktiv) | Brutto-Betrag | LSt-Effekt | SV-Effekt | Netto wirksam |
 |---|---|---|---|---|
-| Nachzahlungszeile (3 × 850 € April–Juni) | € (fiktiv, s. Gesamtsumme unten) | Aufrollung im selben Kalenderjahr möglich, sofern Rückzahlung noch im Jahr des Zuflusses erfolgt (§ 77 Abs 3 EStG) | Höchstbeitragsgrundlagen-Frage offen — **Prüfpunkt, live über ÖGK-Quelle zu klären**, ob Fixum + Nachzahlung die monatliche HBGl über- oder unterschreitet | € _____ |
+| Nachzahlungszeile (3 × 850 € April–Juni) | € (fiktiv, s. Zeile „Verbleibende Forderung" unten) | Aufrollung im selben Kalenderjahr möglich, sofern Rückzahlung noch im Jahr des Zuflusses erfolgt (§ 77 Abs 3 EStG) | Höchstbeitragsgrundlagen-Frage offen — **Prüfpunkt, live über ÖGK-Quelle zu klären**, ob Fixum + Nachzahlung die monatliche HBGl über- oder unterschreitet | € _____ |
 | Laufende Erhöhung (Ausgang A, gutgläubig verbraucht) | entfällt — Ausgang A schließt Rückforderung für diesen Teil aus | entfällt | entfällt | € 0 |
 | **Verbleibende Forderung (nur Nachzahlungszeile, Ausgang B)** | € (fiktiv) | § 16 Abs 2 Satz 2 EStG — gesetzliche DG-Pflicht zur Berücksichtigung beim laufenden Arbeitslohn im aufrechten DV | s. o. | € _____ |
 

@@ -51,7 +51,7 @@ Für die Beweislastverteilung existiert **kein eigener arbeitsrechtsspezifischer
 
 ### Verjährung
 
-Bei Entdeckung nach ~15 Monaten (frühestes betroffenes Zahlungsdatum: April, Jahr 1) ist die 3-Jahres-Frist (**OGH 9 ObA 157/97x**, 26.11.1997, analog § 1486 Z 5 ABGB statt der allgemeinen 30-jährigen Frist des § 1479 ABGB: „Der auf § 1431 ABGB gestützte Anspruch … ist … ein Bereicherungsanspruch aus einem … Geschäft des täglichen Lebens … dem in § 1486 Z 5 ABGB genannten Anspruch des Dienstgebers auf Rückforderung eines Vorschusses nicht unähnlich.") **bei weitem nicht erreicht** — kein Verjährungseinwand zum jetzigen Zeitpunkt, aber im Auge zu behalten, falls sich die Verhandlung über Jahre hinzieht.
+Bei Entdeckung nach ~15 Monaten (frühestes betroffenes Auszahlungsdatum: **Juli, Jahr 1** — die Frist läuft ab **Auszahlung**, nicht ab dem wirtschaftlichen Bezugsmonat; die rückwirkende Nachzahlung für April–Juni floss erst mit der Juli-Abrechnung, s. Abschnitt (4)) ist die 3-Jahres-Frist (**OGH 9 ObA 157/97x**, 26.11.1997, analog § 1486 Z 5 ABGB statt der allgemeinen 30-jährigen Frist des § 1479 ABGB: „Der auf § 1431 ABGB gestützte Anspruch … ist … ein Bereicherungsanspruch aus einem … Geschäft des täglichen Lebens … dem in § 1486 Z 5 ABGB genannten Anspruch des Dienstgebers auf Rückforderung eines Vorschusses nicht unähnlich.") **bei weitem nicht erreicht** — kein Verjährungseinwand zum jetzigen Zeitpunkt, aber im Auge zu behalten, falls sich die Verhandlung über Jahre hinzieht.
 
 ### Zwischenergebnis Gate
 
@@ -65,7 +65,7 @@ Bei Entdeckung nach ~15 Monaten (frühestes betroffenes Zahlungsdatum: April, Ja
 
 ## (3) Konkludente Erhöhung (`konkludente-erhoehung`)
 
-Für den Teil, der im Gate zu Ausgang A tendiert (laufende Erhöhung, € 12.750), ist zusätzlich zu prüfen, ob die Erhöhung nicht doch **gewollt** war — sonst dürfte der Dienstgeber pro futuro nicht einfach auf € 5.100 zurückgehen.
+Für den Teil, der im Gate zu Ausgang A tendiert (laufende Erhöhung, € 12.750), ist zusätzlich zu prüfen, ob die Erhöhung nicht doch **gewollt** — also zu einer schlüssigen Vertragsergänzung nach **§ 863 ABGB** geworden — war; sonst dürfte der Dienstgeber pro futuro nicht einfach auf € 5.100 zurückgehen.
 
 ### RS0014526-Tatbestand — Prüftabelle
 
@@ -83,7 +83,7 @@ RIS-Justiz **RS0014154** (Stamm OGH 4 Ob 35/79, 08.05.1979): Entscheidend ist, �
 
 ### Schriftformklausel
 
-Die im Dienstvertrag vereinbarte Schriftformklausel bindet grundsätzlich beide Seiten; nach RIS-Justiz **RS0038673** (Stamm OGH 7 Ob 509/56, 17.10.1956; Beisatz **T1**, OGH 1 Ob 344/55, SZ 19/214) können die Parteien vom Formvorbehalt „nicht einseitig, wohl aber einverständlich … auch konkludent" abgehen — das setzt aber voraus, dass **die Klausel selbst**, nicht nur die einzelne Abweichung, als einverständlich fallen gelassen erkennbar ist. Eine einmalige, unkommunizierte Fixum-Erhöhung überwindet diese hohe Hürde **nicht**.
+Die im Dienstvertrag vereinbarte Schriftformklausel (§ 884 ABGB) bindet grundsätzlich beide Seiten; nach RIS-Justiz **RS0038673** (Stamm OGH 7 Ob 509/56, 17.10.1956; Beisatz **T1**, OGH 1 Ob 657/37, SZ 19/214) können die Parteien vom Formvorbehalt „nicht einseitig, wohl aber einverständlich … auch konkludent" abgehen — das setzt aber voraus, dass **die Klausel selbst**, nicht nur die einzelne Abweichung, als einverständlich fallen gelassen erkennbar ist. Eine einmalige, unkommunizierte Fixum-Erhöhung überwindet diese hohe Hürde **nicht**.
 
 ### Ergebnis: Ausgang A — keine schlüssige Änderung
 
@@ -108,7 +108,7 @@ Dieser Schritt betrifft **nur** den Teil, der im Gate zu Ausgang B tendiert — 
 | **A — Aktenlage** (`sachverhalt.md`): Fixum durchgehend **unter** HBGl | € 6.400 | € 5.100 / € 5.950 — beide unter € 6.400 | volle **€ 2.550** (3 × € 850, keine Kappung) | € 0 |
 | **B — Variante** (rein hypothetisch, zur Illustration; **nicht** Teil der Aktenlage): Fixum liegt **über** HBGl | € 5.500 | € 5.100 unter, € 5.950 über HBGl (+ € 450 über der Kappungsgrenze) | 3 × (€ 5.500 − € 5.100) = **€ 1.200** | 3 × € 450 = **€ 1.350** (bereits über der HBGl gedeckelt, SV-neutral) |
 
-**Konsequenz:** In Szenario A entspricht der SV-pflichtige Rückforderungsteil der vollen Nachzahlungszeile; in Szenario B wäre nur ein Teilbetrag (€ 1.200 von € 2.550) überhaupt SV-relevant — der Rest hätte, weil er ohnehin oberhalb der Kappungsgrenze lag, **keinen** SV-Effekt gehabt. Welches Szenario zutrifft, ist anhand der **tatsächlich aktuell geltenden** monatlichen HBGl **live bei der ÖGK** zu verifizieren (externe Autorität, kein Primärrecht) — die hier verwendeten Zahlen sind fiktiv und dienen ausschließlich der Illustration der Rechenlogik aus § 45 Abs 1 ASVG.
+**Konsequenz:** In Szenario A entspricht der SV-pflichtige Rückforderungsteil der vollen Nachzahlungszeile; in Szenario B wäre nur ein Teilbetrag (€ 1.200 von € 2.550) überhaupt SV-relevant — der Rest hätte, weil er ohnehin oberhalb der Kappungsgrenze lag, **keinen** SV-Effekt gehabt. Welches Szenario zutrifft, ist anhand der **tatsächlich aktuell geltenden** monatlichen HBGl **live bei der ÖGK** zu verifizieren (externe Autorität, kein Primärrecht) — die hier verwendeten Zahlen sind fiktiv und dienen ausschließlich der Illustration der Rechenlogik aus § 45 Abs 1 ASVG. **Szenario A — SV-Korrekturweg:** Da hier tatsächlich SV-Beiträge auf die volle Nachzahlungszeile entrichtet wurden, läuft die SV-seitige Korrektur über **§ 69 Abs 1 ASVG** (Rückforderung zu Ungebühr entrichteter Beiträge; Verjährung **5 Jahre** ab Zahlung) — gesondert von, und mit längerer Frist als, der zivilrechtlichen 3-Jahres-Verjährung (§ 1486 Z 5 ABGB analog, s. Schritt 2).
 
 ### Lohnsteuer — Aufrollung und Kalenderjahr-Grenze
 
@@ -202,7 +202,7 @@ Eigene Abrechnungshistorie, vollständige DG-Aufstellung (€ 15.900, fiktiv), e
 - Konkludente Bindung durch wiederholte Erhöhung (enger Tatbestand) — RS0014526 (Stamm OGH 9 ObA 205/89, 13.09.1989) — https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJR_19890913_OGH0002_009OBA00205_8900000_001
 - Empfängerhorizont bei schlüssigem Verhalten — RS0014154 (Stamm OGH 4 Ob 35/79, 08.05.1979) — https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJR_19790508_OGH0002_0040OB00035_7900000_002
 - Schweigen/bloße Entgegennahme kein Erklärungswert — RS0047273 (Stamm OGH 10 Ob 511/95), Beisatz T2 (OGH 9 ObA 182/00f) — https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJR_19950509_OGH0002_0100OB00511_9500000_001
-- Formvorbehalt/konkludentes Abgehen — RS0038673 (Stamm OGH 7 Ob 509/56), Beisatz T1 (OGH 1 Ob 344/55) — https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJR_19561017_OGH0002_0070OB00509_5600000_002
+- Formvorbehalt/konkludentes Abgehen — RS0038673 (Stamm OGH 7 Ob 509/56), Beisatz T1 (OGH 1 Ob 657/37) — https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJR_19561017_OGH0002_0070OB00509_5600000_002
 - Änderungsregime (Kontrastfolie, Verschlechterung) — RS0109380 (Stamm OGH 8 ObA 35/98z, 12.02.1998)
 - Aufrechnung/enge Auslegung „im rechtlichen Zusammenhange" — RS0003964 (Stamm OGH 9 ObA 25/88) — https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJR_19880316_OGH0002_009OBA00025_8800000_001
 - dito, Konventionalstrafen-Fall — RS0125436 (Stamm OGH 9 ObA 50/09g) — https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJR_20091029_OGH0002_009OBA00050_09G0000_001
