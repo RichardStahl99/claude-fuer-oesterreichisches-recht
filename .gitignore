@@ -8,6 +8,12 @@ __pycache__/
 .venv/
 venv/
 
+# Echte Fallakte (personenbezogene Daten) — niemals committen
+testakten/lohnzahlung/
+testakten/Wasserverbau/
+testakten/insurance/
+/*.pdf
+
 # macOS
 .DS_Store
 

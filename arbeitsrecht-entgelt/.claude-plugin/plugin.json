@@ -1,0 +1,16 @@
+{
+  "name": "arbeitsrecht-entgelt",
+  "version": "0.1.0",
+  "description": "Entgelt-Überzahlung und Rückabwicklung im aufrechten Dienstverhältnis nach österreichischem Recht: Rückforderbarkeits-Gate (condictio indebiti § 1431 ABGB vs. gutgläubiger Verbrauch, OGH-Linie), Abgrenzung konkludente Gehaltserhöhung (§ 863 ABGB), Brutto/Netto-Rückabwicklung mit Lohnsteuer- und SV-Schicht (EStG/ASVG, Höchstbeitragsgrundlage, Erlass-Falle) und Rückzahlungsmodalitäten (Aufrechnung § 293 EO, Existenzminimum, Verjährung/Verfall, Anerkenntnis-Falle). Sechste Vertikale; Grundlagen unverändert.",
+  "license": "Apache-2.0 OR MIT",
+  "author": {
+    "name": "RichardStahl99",
+    "email": "RichardStahl99@users.noreply.github.com"
+  },
+  "homepage": "https://github.com/RichardStahl99/claude-fuer-oesterreichisches-recht",
+  "keywords": [
+    "arbeitsrecht", "entgelt", "lohnzahlung", "ueberzahlung", "rueckforderung",
+    "condictio-indebiti", "gutglaeubiger-verbrauch", "estg", "asvg",
+    "existenzminimum", "oesterreich"
+  ]
+}
