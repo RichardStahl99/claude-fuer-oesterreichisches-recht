@@ -32,7 +32,7 @@ Der Nachtrag ist ein **einvernehmliches Änderungsangebot** — keine Änderungs
 
 ### Konkludenz-Risiko: Fix-Erhöhung (§ 863 ABGB)
 
-Wird die Fix-Erhöhung auf € 119.000 (fiktiv/illustrativ) erstmals ausbezahlt und von der Mandantin/dem Mandanten vorbehaltlos angenommen, entsteht durch schlüssiges Verhalten eine Bindung an diesen (günstigeren) Betrag — RS0014526 (konkludente Bindung durch wiederholte Annahme). **Nicht** damit verbunden wird die gleichzeitige Annahme der Verschlechterungen: Klauseln, die schlechter stellen, können nach § 863 ABGB (RS0042828 — strenge Anforderungen an schlüssige Erklärungen; RS0014154 — Empfängerhorizont) **nicht konkludent** in das Vertragsverhältnis einfließen; bloße Entgegennahme hat keinen Erklärungswert (RS0047273 [T2]). Vorbehaltlose Annahme des höheren Fixums bedeutet also: Fix-Bindung ja, Verschlechterungen nein — aber der Hebel für den Gesamtvorbehalt schwindet.
+Wird die Fix-Erhöhung auf € 119.000 (fiktiv/illustrativ) erstmals ausbezahlt und von der Mandantin/dem Mandanten vorbehaltlos angenommen, entsteht durch schlüssiges Verhalten eine Bindung an diesen (günstigeren) Betrag — RS0014526 (konkludente Bindung durch wiederholte Annahme). **Nicht** damit verbunden wird die gleichzeitige Annahme der Verschlechterungen: Klauseln, die schlechter stellen, können nach § 863 ABGB (RS0014154 — Empfängerhorizont) **nicht konkludent** in das Vertragsverhältnis einfließen; bloße Entgegennahme hat keinen Erklärungswert (RS0047273 [T2]). Vorbehaltlose Annahme des höheren Fixums bedeutet also: Fix-Bindung ja, Verschlechterungen nein — aber der Hebel für den Gesamtvorbehalt schwindet.
 
 **Handlung:** Vor nächster Auszahlung schriftlichen Vorbehalt setzen: „Ich nehme die Auszahlung unter ausdrücklichem Vorbehalt aller Rechte entgegen und lehne den 1. Nachtrag in seiner vorliegenden Form ab."
 
@@ -43,7 +43,7 @@ Wird die Fix-Erhöhung auf € 119.000 (fiktiv/illustrativ) erstmals ausbezahlt 
 | Änderungsweg | Einvernehmliches Angebot, **nicht** Änderungskündigung |
 | Status ohne Unterschrift | Bestandsvertrag gilt vollständig |
 | Fix-Erhöhung konkludent | Möglich nach erster vorbehaltloser Auszahlung (§ 863 ABGB) |
-| Verschlechterungen konkludent | Nein — § 863 ABGB + RS0042828 + RS0014154 |
+| Verschlechterungen konkludent | Nein — § 863 ABGB + RS0014154 |
 
 ---
 
@@ -153,9 +153,8 @@ Bei berechtigtem vorzeitigem Austritt nach § 26 Z 2 AngG (GNR 10008069, Artikel
 - Änderungsregime / Bestandsvertrag — RS0109380 (OGH 12.02.1998, 8 ObA 35/98z)
 - Konkludente Bindung durch wiederholte Annahme — RS0014526
 - Empfängerhorizont bei schlüssigem Verhalten — RS0014154
-- Strenge Anforderungen an schlüssige Erklärungen — RS0042828
 - Bloße Entgegennahme = kein Erklärungswert — RS0047273 [T2]
-- Verschlechterung wirkt nicht konkludent zurück — § 863 ABGB + RS0042828 + RS0014154 (RS0124521 betrifft Unverbindlichkeitsvorbehalt für Sonderzahlungen, nicht diese Proposition)
+- Verschlechterung wirkt nicht konkludent zurück — § 863 ABGB + RS0014154 (RS0124521 betrifft Unverbindlichkeitsvorbehalt für Sonderzahlungen, nicht diese Proposition)
 - § 879 Abs 3 ABGB Leitdoktrin — RS0016914 (OGH 1 Ob 581/83; bestätigt OGH 1 Ob 105/10p)
 - Bonus-Widerrufsvorbehalt / Toleranzschwelle — RS0112269 (OGH 8 ObA 16/03s) [Volltext abrufen]
 - All-in / Durchrechnungszeitraum Kalenderjahr (AZG § 19) — RS0131677 (OGH 27.09.2017, 9 ObA 28/17h)

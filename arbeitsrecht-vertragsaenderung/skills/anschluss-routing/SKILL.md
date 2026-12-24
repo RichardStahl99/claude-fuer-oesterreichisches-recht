@@ -48,6 +48,7 @@ Vier Fragen bestimmen, wohin weitergeleitet wird:
 | Verbindliche rechtliche Beurteilung, Verhandlungsstrategie oder Klagseinbringung | **AK Wien** (Arbeiterkammer Wien, arbeitsrechtsberatung@akwien.at) / **Arbeitsrechtsanwalt** | Anwaltliches Mandat; Klagseinbringung beim ASG |
 | Struktureller Schutz: Betrieb hat ≥ 5 AN, kein Betriebsrat, kollektive Schutzlücke | **Betriebsrat gründen** (§ 40 ArbVG — prospektiv; Initiative der Belegschaft) | Betriebsratswahl nach §§ 40 ff ArbVG; GNR 10008329 |
 | Jahressechstel-Ausschöpfung, steuerliche Optimierung bei Sonderzahlungen, Entgeltstruktur | **Steuerberater** | Steuerliche Beurteilung der Entgeltänderung (Jahressechstel, lohnsteuerliche Behandlung von Sonderzahlungen — EStG; keine §-Zitation ohne verifizierten RIS-Permalink) |
+| Entgelt wurde irrtümlich über-/nachgezahlt, Dienstgeber fordert zurück | Plugin **`arbeitsrecht-entgelt`** (`einstieg-entgelt`) | Rückforderbarkeits-Gate (§ 1431 ABGB vs. gutgläubiger Verbrauch), Brutto/Netto-Steuer-SV, Rückzahlungsmodalitäten |
 
 ## Hinweis
 
